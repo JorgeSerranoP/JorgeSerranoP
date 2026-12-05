@@ -1,20 +1,17 @@
 <img src="./header.svg" width="100%" alt="Jorge Serrano, frontend engineer">
 
-Angular and TypeScript · AI Tools at [Celonis](https://www.celonis.com/).
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,nodejs,git,github,astro,supabase,vercel,figma&theme=dark&perline=7" />
-    <img alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Node.js, Git, GitHub, Astro, Supabase, Vercel, Figma" src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,nodejs,git,github,astro,supabase,vercel,figma&theme=light&perline=7" />
-  </picture>
-</p>
-
 ## About me
 
 - 💼 Frontend engineer on the AI Tools team at [Celonis](https://www.celonis.com/)
 - 📦 I care about the product: the problem, the person using it, and what ships
 - ❤️ I like Angular, TypeScript, and giving a model precise context before I trust what it writes
 - 🎓 Computer Engineering at Universidad Carlos III de Madrid, and still learning
+
+## Stack
+
+<p align="left">
+    <img alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Node.js, Git, GitHub, Astro, Supabase, Vercel, Figma" src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,nodejs,git,github,astro,supabase,vercel,figma&theme=dark&perline=7" />
+</p>
 
 ## GitHub
 
