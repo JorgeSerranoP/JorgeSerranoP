@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Jorge Serrano</title>
+  <desc id="desc">Frontend engineer in Madrid</desc>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="16" fill="#0D1117" stroke="#30363D"/>
+  <text x="600" y="86" text-anchor="middle" fill="#E6EDF3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="600">Jorge Serrano</text>
+  <rect x="568" y="108" width="64" height="3" rx="1.5" fill="#58A6FF"/>
+  <text x="600" y="148" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Frontend engineer · Madrid</text>
+</svg>
