@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="Jorge Serrano, frontend engineer">
+<img src="./banner.svg" width="100%" alt="Jorge Serrano, frontend engineer">
 
 ## About me
 

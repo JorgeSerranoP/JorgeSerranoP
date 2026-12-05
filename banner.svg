@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Jorge Serrano</title>
+  <desc id="desc">Frontend engineer in Madrid. A network of AI agents passing work between them.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="16" fill="#0D1117" stroke="#30363D"/>
+  <text x="64" y="78" fill="#58A6FF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" style="letter-spacing:3px">AI AGENTS</text>
+  <text x="64" y="128" fill="#E6EDF3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="600">Jorge Serrano</text>
+  <rect x="64" y="148" width="56" height="3" rx="1.5" fill="#58A6FF"/>
+  <text x="64" y="186" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Frontend engineer · Madrid</text>
+  <line x1="760" y1="52" x2="760" y2="198" stroke="#21262D" stroke-width="1"/>
+  <g transform="translate(40 8)">
+    <circle cx="980" cy="125" r="86" fill="#58A6FF" opacity="0.05"/>
+    <g fill="none" stroke="#58A6FF" stroke-width="1.25" stroke-linecap="round" opacity="0.45" stroke-dasharray="2 8">
+      <path d="M840 68 L980 125"><animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.2s" repeatCount="indefinite"/></path>
+      <path d="M1105 72 L980 125"><animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.6s" repeatCount="indefinite"/></path>
+      <path d="M1125 158 L980 125"><animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.1s" repeatCount="indefinite"/></path>
+      <path d="M900 198 L980 125"><animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.8s" repeatCount="indefinite"/></path>
+      <path d="M820 150 L980 125"><animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.4s" repeatCount="indefinite"/></path>
+    </g>
+    <circle cx="980" cy="125" r="18" fill="none" stroke="#58A6FF" stroke-width="1.5">
+      <animate attributeName="r" values="16;30;16" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0;0.65" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="125" r="11" fill="#58A6FF"/>
+    <circle cx="840" cy="68" r="6" fill="#79C0FF"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1105" cy="72" r="5.5" fill="#79C0FF"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1125" cy="158" r="6" fill="#79C0FF"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="198" r="6.5" fill="#3FB950"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="150" r="5.5" fill="#79C0FF"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.3s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <g transform="translate(840 68)">
+      <circle r="3.5" fill="#E6EDF3">
+        <animateMotion dur="8s" repeatCount="indefinite" path="M0 0 L140 57 L285 90 L60 130 L-20 82 L140 57 L265 4 L0 0"/>
+      </circle>
+      <circle r="3" fill="#58A6FF">
+        <animateMotion dur="8s" begin="-4s" repeatCount="indefinite" path="M0 0 L140 57 L285 90 L60 130 L-20 82 L140 57 L265 4 L0 0"/>
+      </circle>
+    </g>
+  </g>
+</svg>
