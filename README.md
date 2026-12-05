@@ -10,7 +10,7 @@
 ## Stack
 
 <p align="left">
-    <img alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Node.js, Git, GitHub, Astro, Supabase, Vercel, Figma" src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,nodejs,git,github,astro,supabase,vercel,figma&theme=dark&perline=7" />
+    <img alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Git, GitHub, Astro, Supabase, Vercel" src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,git,github,astro,supabase,vercel&theme=dark&perline=12" />
 </p>
 
 ## GitHub
