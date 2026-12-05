@@ -28,9 +28,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jorge-serrano-perez/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:jorgeserranoperez00@gmail.com">jorgeserranoperez00@gmail.com</a>
+  <a href="https://www.linkedin.com/in/jorge-serrano-perez/">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn" /><br/>LinkedIn
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:jorgeserranoperez00@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Gmail" /><br/>Email
+  </a>
 </p>
 
 <p align="center"><i>Anyone who keeps learning stays young.</i> — Henry Ford</p>

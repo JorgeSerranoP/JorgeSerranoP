@@ -1,11 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <title id="title">Jorge Serrano</title>
   <desc id="desc">Frontend engineer in Madrid. A network of AI agents passing work between them.</desc>
+  <defs>
+    <clipPath id="card">
+      <rect x="1" y="1" width="1198" height="248" rx="16"/>
+    </clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1" fill="#8B949E"/>
+      <animate attributeName="x" from="0" to="22" dur="12s" repeatCount="indefinite"/>
+    </pattern>
+  </defs>
   <rect x="0.5" y="0.5" width="1199" height="249" rx="16" fill="#0D1117" stroke="#30363D"/>
-  <text x="64" y="78" fill="#58A6FF" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" style="letter-spacing:3px">AI AGENTS</text>
-  <text x="64" y="128" fill="#E6EDF3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="600">Jorge Serrano</text>
-  <rect x="64" y="148" width="56" height="3" rx="1.5" fill="#58A6FF"/>
-  <text x="64" y="186" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Frontend engineer · Madrid</text>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="250" fill="url(#dots)" opacity="0.28"/>
+  </g>
+  <text x="64" y="112" fill="#E6EDF3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="600">Jorge Serrano</text>
+  <rect x="64" y="132" width="56" height="3" rx="1.5" fill="#58A6FF"/>
+  <text x="64" y="170" fill="#8B949E" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18">
+    <tspan font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">💻</tspan>
+    <tspan> Frontend engineer · </tspan>
+    <tspan font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">📍</tspan>
+    <tspan> Madrid</tspan>
+  </text>
   <line x1="760" y1="52" x2="760" y2="198" stroke="#21262D" stroke-width="1"/>
   <g transform="translate(40 8)">
     <circle cx="980" cy="125" r="86" fill="#58A6FF" opacity="0.05"/>
