@@ -29,11 +29,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jorge-serrano-perez/">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" alt="LinkedIn" /><br/>LinkedIn
+    <img src="./linkedin.svg" width="120" height="78" alt="LinkedIn" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:jorgeserranoperez00@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" height="32" alt="Gmail" /><br/>Email
+    <img src="./email.svg" width="120" height="78" alt="Email" />
   </a>
 </p>
 
